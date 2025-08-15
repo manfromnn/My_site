@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Группа компаний ЭйВиБи Групп</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Логотип" class="logo-img">
+                <div style="clear: left;"></div>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <div class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <div class="header-contact">
+                <p>
+                    <!-- <span class="clickable-address" data-map="nnov" onclick="openMapModal(this)">
+                        Нижний Новгород, ул. Студенческая, 8
+                    </span> -->
+					<span class="clickable-address" 
+						onclick="window.open('https://yandex.ru/maps/?text=Нижний Новгород, ул. Студенческая, 8', '_blank')">
+						Нижний Новгород, ул. Студенческая, 8
+					</span>
+                </p>
+				<p>
+                    <!-- <span class="clickable-address" data-map="moscow" onclick="openMapModal(this)">
+                        г.о. Люберцы, пгт. Томилино, ул.Гоголя, 54к2
+                    </span> -->
+					<span class="clickable-address" 
+						onclick="window.open('https://yandex.ru/maps/?text=г.о. Люберцы, пгт. Томилино, ул.Гоголя, 54к2', '_blank')">
+						г.о. Люберцы, пгт. Томилино, ул.Гоголя, 54к2
+					</span>
+                </p>
+                <div class="phone">
+                    <i class="fas fa-phone"></i>
+                    <div>+7 (831) 435-18-05</div>
+                </div>
+            </div>
+            
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#projects">Проекты</a></li>
+                        <li><a href="#about">О компании</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="social-links">
+                    <a href="https://vk.com/club231612846" target="_blank"><i class="fab fa-vk"></i></a>
+                    <a href="https://t.me/+9Opl0yMVtE84MDgy" target="_blank"><i class="fab fa-telegram"></i></a>
+                </div>
+				
+				<div class="mobile-menu-close" onclick="toggleMobileMenu()">
+					<i class="fas fa-times"></i>
+				</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <h1>Профессиональные решения в архитектуре и строительстве</h1>
+            <p>Полный комплекс услуг от проектирования до строительства под ключ с гарантией качества</p>
+            <a href="#contact" class="btn">Заказать консультацию</a>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши услуги</h2>
+                <p>Комплексные решения для реализации ваших проектов любой сложности</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Услуга 1 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/project.jpg" 
+                             alt="Архитектурное проектирование" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Архитектурное проектирование и дизайн</h3>
+                        <p>Разработка архитектурных концепций и рабочих чертежей для жилых и коммерческих объектов</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Эскизное проектирование</li>
+                            <li><i class="fas fa-check"></i> Дизайн и 3D-визуализация</li>
+                            <li><i class="fas fa-check"></i> Рабочая документация</li>
+                            <li><i class="fas fa-check"></i> Смежное проектирование</li>
+                            <li><i class="fas fa-check"></i> Ландшафтный дизайн</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-1')">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Услуга 2 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/develop.jpg" 
+                             alt="Строительство" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Строительство и ремонт</h3>
+                        <p>Реализация проектов любой сложности под ключ с соблюдением сроков и стандартов качества</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Малоэтажное строительство</li>
+                            <li><i class="fas fa-check"></i> Реконструкция зданий</li>
+                            <li><i class="fas fa-check"></i> Отделочные работы</li>
+                            <li><i class="fas fa-check"></i> Инженерные коммуникации</li>
+                            <li><i class="fas fa-check"></i> Автоматизированные системы</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-2')">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Услуга 3 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/compl.jpg" 
+                             alt="Поставки материалов" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Комплексные поставки</h3>
+                        <p>Обеспечение объектов материалами и оборудованием от проверенных производителей</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Строительные материалы</li>
+                            <li><i class="fas fa-check"></i> Отделочные материалы</li>
+                            <li><i class="fas fa-check"></i> Светопрозрачные конструкции</li>
+                            <li><i class="fas fa-check"></i> Оборудование и комплектующие</li>
+                            <li><i class="fas fa-check"></i> Тендерные поставки</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-3')">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Услуга 4 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/decor.jpg" 
+                             alt="Поставки материалов" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Изготовление декоративных изделий</h3>
+                        <p>Производство декоративных элементов для улицы и интерьера по индивидуальному заказу</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Малые формы</li>
+                            <li><i class="fas fa-check"></i> Декоративные панели</li>
+                            <li><i class="fas fa-check"></i> Фактурные покрытия</li>
+                            <li><i class="fas fa-check"></i> Предметы интерьера</li>
+                            <li><i class="fas fa-check"></i> Витражное остекление</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-4')">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Услуга 5 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/tehnika.jpg" 
+                             alt="Поставки материалов" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Спецтехника и грузоперевозки</h3>
+                        <p>Услуги спецтехники, доставка товаров и грузов различного назначения</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Услуги экскаватора-погрузчика</li>
+                            <li><i class="fas fa-check"></i> Планировка и благоустройство</li>
+                            <li><i class="fas fa-check"></i> Горизонтально-направленное бурение</li>
+                            <li><i class="fas fa-check"></i> Бурение скважин</li>
+                            <li><i class="fas fa-check"></i> Транспортная логистика</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-5')">Подробнее</button>
+                    </div>
+                </div>
+                
+                <!-- Услуга 6 -->
+                <div class="service-card">
+                    <div class="service-img-container">
+                        <img src="images/zemlya.jpg" 
+                             alt="Поставки материалов" class="service-img">
+                    </div>
+                    <div class="service-content">
+                        <h3>Земля и недвижимость</h3>
+                        <p>Консультативная и юридическая помощь, сопровождение в сделках по движимому и недвижимому имуществу, земельным участкам</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check"></i> Покупка и продажа</li>
+                            <li><i class="fas fa-check"></i> Аренда</li>
+                            <li><i class="fas fa-check"></i> Оформление документации</li>
+                            <li><i class="fas fa-check"></i> Мелиорация и изыскания</li>
+                            <li><i class="fas fa-check"></i> Девелопмент</li>
+                        </ul>
+                        <button class="btn" onclick="openModal('service-detail-6')">Подробнее</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши проекты</h2>
+                <p>Реализованные работы, демонстрирующие наш профессионализм и подход</p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Проект 1 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-1')">
+                    <img src="images/flat/title.jpg" 
+                         alt="Квартира" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Интерьер квартиры</h3>
+                        <p>Современный дизайн интерьера</p>
+                    </div>
+                </div>
+                
+                <!-- Проект 2 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-2')">
+                    <img src="images/church/title.jpg" 
+                         alt="Церковь" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Благоустройство территории при церкви"</h3>
+                        <p>Ландшафтный дизайн для духовного отдыха</p>
+                    </div>
+                </div>
+                
+                <!-- Проект 3 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-3')">
+                    <img src="images/facade/title.jpg" 
+                         alt="Коттедж" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Дизайн фасада коттеджа</h3>
+                        <p>Современная интерпретация классического фасада.</p>
+                    </div>
+                </div>
+                
+                <!-- Проект 4 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-4')">
+                    <img src="images/flat2/title.jpg" 
+                         alt="Квартира" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Визуализация квартиры</h3>
+                        <p>Эксклюзивный интерьер</p>
+                    </div>
+                </div>
+
+                <!-- Проект 5 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-5')">
+                    <img src="images/house/title.jpg" 
+                         alt="Коттедж" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Визуализация фасада</h3>
+                        <p>Дизайн фасада коттеджа</p>
+                    </div>
+                </div>
+
+                <!-- Проект 6 -->
+                <div class="portfolio-item" onclick="openModal('project-detail-6')">
+                    <img src="images/entrance_group/title.jpg" 
+                         alt="Ресторан" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Входная группа цокольного этажа</h3>
+                        <p>Функциональная и эстетичная входная группа</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section id="about">
+        <div class="container">
+            <div class="about">
+                <div class="about-img-container">
+                    <img src="images/about2.jpg" 
+                         alt="Наша команда" class="about-img">
+                </div>
+                <div class="about-content">
+                    <h2>О нашей компании</h2>
+                    <p>Мы - команда профессионалов с многолетним опытом в области архитектуры, строительства и дизайна. Наша миссия - создавать уникальные пространства, которые сочетают в себе функциональность, эстетику и инновационные решения.</p>
+                    <p>С 2002 года мы реализовали более 300 проектов различной сложности, от частных домов до крупных коммерческих объектов. Наш подход основан на глубоком анализе потребностей клиента, внимании к деталям и строгом соблюдении сроков.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="number">20+</div>
+                            <div class="text">Лет работы</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="number">300+</div>
+                            <div class="text">Проектов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="number">25+</div>
+                            <div class="text">Специалистов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="number">100%</div>
+                            <div class="text">Завершённых объектов</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Наши преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <div class="section-title">
+                <h2>Наши преимущества</h2>
+                <p>Почему клиенты выбирают нас</p>
+            </div>
+            
+            <div class="advantages-grid">
+                <!-- Преимущество 1 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Качество и надежность</h3>
+                    <p>Строгий контроль на всех этапах работ с использованием лучших материалов</p>
+                </div>
+                
+                <!-- Преимущество 2 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Соблюдение сроков</h3>
+                    <p>Гарантируем выполнение работ точно в установленные договором сроки</p>
+                </div>
+                
+                <!-- Преимущество 3 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-ruler-combined"></i>
+                    </div>
+                    <h3>Индивидуальный подход</h3>
+                    <p>Уникальные решения для каждого проекта с учетом всех пожеланий</p>
+                </div>
+                
+                <!-- Преимущество 4 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Оптимальные цены</h3>
+                    <p>Гибкая ценовая политика без скрытых платежей и накруток</p>
+                </div>
+                
+                <!-- Преимущество 5 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Профессиональная команда</h3>
+                    <p>Квалифицированные специалисты с многолетним опытом работы</p>
+                </div>
+                
+                <!-- Преимущество 6 -->
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Гарантия на работы</h3>
+                    <p>Предоставляем официальную гарантию на все виды выполненных работ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="suppliers-marquee">
+        <h3 class="suppliers-title">Бренды с которыми мы работаем</h3>
+        <div class="marquee-container">
+            <div class="marquee-track">
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier1.png" alt="Поставщик 1">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier2.png" alt="Поставщик 2">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier3.png" alt="Поставщик 3">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier4.png" alt="Поставщик 4">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier5.png" alt="Поставщик 5">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier6.png" alt="Поставщик 6">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier7.png" alt="Поставщик 7">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier8.png" alt="Поставщик 8">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier9.png" alt="Поставщик 9">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier10.png" alt="Поставщик 10">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier11.png" alt="Поставщик 11">
+                </div>
+                
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier1.png" alt="Поставщик 1">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier2.png" alt="Поставщик 2">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier3.png" alt="Поставщик 3">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier4.png" alt="Поставщик 4">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier5.png" alt="Поставщик 5">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier6.png" alt="Поставщик 6">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier7.png" alt="Поставщик 7">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier8.png" alt="Поставщик 8">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier9.png" alt="Поставщик 9">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier10.png" alt="Поставщик 10">
+                </div>
+                <div class="marquee-item">
+                    <img src="images/suppliers/supplier11.png" alt="Поставщик 11">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Контакты</h2>
+                <p>Свяжитесь с нами для обсуждения вашего проекта</p>
+            </div>
+            
+            <!-- 4-колоночная сетка -->
+            <div class="contact-grid four-columns">
+                <!-- Колонка 1: Контакты -->
+                <div class="contact-col">
+                    <h3>Наши контакты</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="clickable-address" 
+								onclick="window.open('https://yandex.ru/maps/?text=Нижний Новгород, ул. Студенческая, 8', '_blank')">
+								Офис: г. Нижний Новгород, ул. Студенческая, 8
+							</span>
+						</div>	
+						<div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+							
+							<span class="clickable-address" 
+								onclick="window.open('https://yandex.ru/maps/?text=Нижний Новгород, ул. Яблоневая, 25', '_blank')">
+								Склад: г. Нижний Новгород, ул. ул. Яблоневая, 25
+							</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span class="clickable-address" 
+								onclick="window.open('https://yandex.ru/maps/?text=г.о. Люберцы, пгт. Томилино, ул.Гоголя, 54к2', '_blank')">
+								Офис-склад: г.о. Люберцы, пгт. Томилино, ул.Гоголя, 54к2
+							</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <p>+7 (831) 435-18-05</p>
+                                <p>+7 (905) 194-58-42</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>info@gk-avb.ru</div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>Пн-Пт: 9:00 - 18:00</div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://vk.com/club231612846" target="_blank"><i class="fab fa-vk"></i></a>
+                        <a href="https://t.me/+9Opl0yMVtE84MDgy" target="_blank"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Колонка 2: О компании -->
+                <div class="contact-col">
+                    <h3>О компании</h3>
+                    <p>Профессиональные услуги в области архитектуры, строительства и дизайна с 2002 года.</p>
+                    <p>Мы создаем пространства, вдохновляющие на достижение большего.</p>
+                </div>
+                
+                <!-- Колонка 3: Наши услуги -->
+                <div class="contact-col">
+                    <h3>Наши услуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Архитектурное проектирование и дизайн</a></li>
+                        <li><a href="#services">Строительство и ремонт</a></li>
+                        <li><a href="#services">Комплексные поставки</a></li>
+                        <li><a href="#services">Изготовление декоративных изделий</a></li>
+                        <li><a href="#services">Спецтехника и грузоперевозки</a></li>
+                        <li><a href="#services">Земля и недвижимость</a></li>
+                        <li><a href="#services">Госконтракты</a></li>
+                        <li><a href="#services">Благотворительная деятельность</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Колонка 4: Быстрые ссылки -->
+                <div class="contact-col">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#projects">Проекты</a></li>
+                        <li><a href="#about">О компании</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo-container">
+                <img src="images/logo.jpg" alt="Логотип компании" class="footer-logo">
+            </div>
+            <div class="copyright">
+                <p>&copy; Информация, опубликованная на сайте предназначена для ознакомительных целей и не является публичной офертой, определяемой положениями Статьи 437 (2) ГК РФ. 
+                Политика конфиденциальности</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна для услуг -->
+    <!-- Услуга 1 -->
+    <div id="service-detail-1" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Архитектурное проектирование и дизайн</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/project.jpg" 
+                     alt="Архитектурное проектирование и дизайн" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Наша команда архитекторов создает уникальные проекты, сочетающие функциональность, эстетику и инновационные решения. Мы специализируемся на разработке архитектурных концепций для жилых и коммерческих объектов любой сложности.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn" onclick="showSubSection('section1', this)">Этапы работы</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('section2', this)">Примеры работ</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="section1" class="sub-section">
+                        <div class="sub-section-header" onclick="toggleSubSection(this)">
+                            <h4>Этапы работы</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="sub-section-content">                            
+                            <p>1. Консультация и анализ требований клиента</p>
+                            <p>2. Разработка эскизного проекта</p>
+                            <p>3. Создание 3D-визуализации</p>
+                            <p>4. Подготовка рабочей документации</p>
+                            <p>5. Авторский надзор за реализацией проекта</p>
+                        </div>
+                    </div>
+                    
+                    <div id="section2" class="sub-section">
+                        <div class="sub-section-header" onclick="toggleSubSection(this)">
+                            <h4>Примеры работ</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="sub-section-content">                            
+                            <div class="modal-gallery">
+                                <img src="https://gk-avb.ru/images/flat/2.jpg" 
+                                     alt="Проект 1" onclick="openLightbox('https://gk-avb.ru/images/flat/2.jpg')">
+                                <img src="https://gk-avb.ru/images/flat/5.jpg"
+                                     alt="Проект 2" onclick="openLightbox('https://gk-avb.ru/images/flat/5.jpg')">
+                                <img src="https://gk-avb.ru/images/church/3.jpg" 
+                                     alt="Проект 3" onclick="openLightbox('https://gk-avb.ru/images/church/3.jpg')">
+                                <img src="https://gk-avb.ru/images/church/6.jpg" 
+                                     alt="Проект  4" onclick="openLightbox('https://gk-avb.ru/images/church/6.jpg')">
+                                <img src="https://gk-avb.ru/images/facade/title.jpg" 
+                                     alt="Проект 5" onclick="openLightbox('https://gk-avb.ru/images/facade/title.jpg')">
+                                <img src="https://gk-avb.ru/images/church/5.jpg" 
+                                     alt="Проект 6" onclick="openLightbox('https://gk-avb.ru/images/church/5.jpg')">
+                                <img src="https://gk-avb.ru/images/flat2/36.jpg" 
+                                     alt="Проект 7" onclick="openLightbox('https://gk-avb.ru/images/flat2/36.jpg')">
+                                <img src="https://gk-avb.ru/images/flat2/34.jpg" 
+                                     alt="Проект 8" onclick="openLightbox('https://gk-avb.ru/images/flat2/34.jpg')">
+                                <img src="https://gk-avb.ru/images/house/1.jpg" 
+                                     alt="Проект 9" onclick="openLightbox('https://gk-avb.ru/images/house/1.jpg')">
+                                <img src="https://gk-avb.ru/images/flat2/30.jpg" 
+                                     alt="Проект 10" onclick="openLightbox('https://gk-avb.ru/images/flat2/30.jpg')">
+                                <img src="https://gk-avb.ru/images/entrance_group/title.jpg" 
+                                     alt="Проект 11" onclick="openLightbox('https://gk-avb.ru/images/entrance_group/title.jpg')">
+                                <img src="https://gk-avb.ru/images/church/4.jpg" 
+                                     alt="Проект 12" onclick="openLightbox('https://gk-avb.ru/images/church/4.jpg')">     
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="section3" class="sub-section">
+                        <div class="sub-section-header" onclick="toggleSubSection(this)">
+                            <h4>Наши преимущества</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="sub-section-content">                            
+                            <p>• Индивидуальный подход к каждому проекту</p>
+                            <p>• Использование современных технологий проектирования</p>
+                            <p>• Соблюдение сроков и бюджетов</p>
+                            <p>• Команда опытных специалистов</p>
+                            <p>• Полное сопровождение проекта на всех этапах</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Услуга 2 -->
+    <div id="service-detail-2" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Строительство и ремонт</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/develop.jpg" 
+                     alt="Строительство и ремонт" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Мы предоставляем полный спектр строительных и ремонтных работ для объектов различной сложности. От фундамента до финишной отделки - мы гарантируем качество и соблюдение сроков.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('service2-section1', this)">Этапы работы</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service2-section2', this)">Примеры работ</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service2-section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="service2-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Этапы работы</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>1. Выезд специалиста и составление сметы</p>
+                            <p>2. Подготовка объекта к работе</p>
+                            <p>3. Черновые строительные работы</p>
+                            <p>4. Монтаж инженерных коммуникаций</p>
+                            <p>5. Чистовые отделочные работы</p>
+                            <p>6. Установка мебели и оборудования</p>
+                            <p>7. Сдача объекта</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service2-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Примеры работ</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="https://avatars.mds.yandex.net/get-ydo/3580629/2a0000018949c9b5887b978f8a68eac6c031/diploma" 
+                                     alt="Объект 1" onclick="openLightbox('https://avatars.mds.yandex.net/get-ydo/3580629/2a0000018949c9b5887b978f8a68eac6c031/diploma')">
+                                <img src="https://static.tildacdn.com/tild3562-6632-4437-a139-656134616634/DSC_7466-HDR_2_1.jpg" 
+                                     alt="Объект 2" onclick="openLightbox('https://static.tildacdn.com/tild3562-6632-4437-a139-656134616634/DSC_7466-HDR_2_1.jpg')">
+                                <img src="https://newphoto.club/pics/uploads/posts/2023-05/1684383595_newphoto-club-p-sotsialnaya-otdelka-kvartir-19.jpg" 
+                                     alt="Объект 3" onclick="openLightbox('https://newphoto.club/pics/uploads/posts/2023-05/1684383595_newphoto-club-p-sotsialnaya-otdelka-kvartir-19.jpg')">
+                                <img src="https://amk-remont.ru/wp-content/uploads/2023/09/9626419f29d1.jpg" 
+                                     alt="Объект 4" onclick="openLightbox('https://amk-remont.ru/wp-content/uploads/2023/09/9626419f29d1.jpg')">     
+                                <img src="https://www.remont-pervostroitel.ru/upload/resize_cache/iblock/610/1174_783_2/6102fc27a6e5a8ffc8985d52f336d031.JPG" 
+                                     alt="Объект 5" onclick="openLightbox('https://www.remont-pervostroitel.ru/upload/resize_cache/iblock/610/1174_783_2/6102fc27a6e5a8ffc8985d52f336d031.JPG')">
+                                <img src="https://sk-chestnyeprocessy.ru/assets/images/products/254/image_h_670/keys1-1.jpg" 
+                                     alt="Объект 6" onclick="openLightbox('https://sk-chestnyeprocessy.ru/assets/images/products/254/image_h_670/keys1-1.jpg')">
+                                <img src="https://avatars.mds.yandex.net/get-ydo/880658/2a0000016b08f4ba4d6b84504f0598e96181/diploma" 
+                                     alt="Объект 7" onclick="openLightbox('https://avatars.mds.yandex.net/get-ydo/880658/2a0000016b08f4ba4d6b84504f0598e96181/diploma')">
+                                <img src="https://cache3.youla.io/files/images/720_720_out/5c/2a/5c2abcbff567959bda4a53e2.jpg" 
+                                     alt="Объект 8" onclick="openLightbox('https://cache3.youla.io/files/images/720_720_out/5c/2a/5c2abcbff567959bda4a53e2.jpg')">
+                                <img src="https://static.prian.ru/uploads/2022_11/28/20221128165628443194683o.jpg" 
+                                     alt="Объект 9" onclick="openLightbox('https://avatars.mds.yandex.net/get-ydo/2793943/2a00000175acd02c8b4c89941fe2996b6462/diploma')">
+                                <img src="https://avatars.mds.yandex.net/get-ydo/2784159/2a000001748bd000fc124133f746b7ea8d3d/diploma" 
+                                     alt="Объект 10" onclick="openLightbox('https://avatars.mds.yandex.net/get-ydo/2784159/2a000001748bd000fc124133f746b7ea8d3d/diploma')">
+                                <img src="https://avatars.mds.yandex.net/i?id=96caa8091db2cc1fd9d4d263180a91ad_l-5220721-images-thumbs&n=13" 
+                                     alt="Объект 11" onclick="openLightbox('https://avatars.mds.yandex.net/i?id=96caa8091db2cc1fd9d4d263180a91ad_l-5220721-images-thumbs&n=13')">
+                                <img src="https://i.pinimg.com/originals/db/95/ef/db95efa5c0556eddfecf65567aa466bd.jpg" 
+                                     alt="Объект 12" onclick="openLightbox('https://i.pinimg.com/originals/db/95/ef/db95efa5c0556eddfecf65567aa466bd.jpg')">     
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="service2-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Наши преимущества</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Собственные бригады квалифицированных рабочих</p>
+                            <p>• Использование качественных материалов</p>
+                            <p>• Фиксированные сроки выполнения</p>
+                            <p>• Повышенная гарантия на все виды работ</p>
+                            <p>• Технический надзор на всех этапах</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Услуга 3 -->
+    <div id="service-detail-3" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Комплексные поставки</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/compl.jpg" 
+                     alt="Комплексные поставки" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Мы обеспечиваем строительные объекты всеми необходимыми материалами от ведущих производителей. Наши партнерские отношения с поставщиками позволяют предлагать лучшие цены без потери качества.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('service3-section1', this)">Категории материалов</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service3-section2', this)">Производители</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service3-section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="service3-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Категории материалов</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Общестроительные и отделочные материалы</p>
+                            <p>• Кровельные и фасадные материалы</p>
+                            <p>• Гидроизоляционные и теплоизоляционные материалы</p>
+                            <p>• Электрические и светотехнические изделия</p>
+                            <p>• Отопительное и вентиляционное оборудование</p>
+                            <p>• Системы безопасности и автоматизации</p>
+                            <p>• Дверные и оконные конструкции</p>
+                            <p>• Облицовочные отделочные материалы</p>
+                            <p>• Строительные химические материалы</p>
+                            <p>• Сантехнические изделия</p>
+                            <p>• Строительная техника и оборудование</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service3-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Производители</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• ReMaf - уличная экомебель. Наша организация является официальным представителем Экозавода в Нижегородской области</p>
+                            <p>• Knauf - гипсокартон и смеси</p>
+                            <p>• Tarkett - напольные покрытия</p>
+                            <p>• Henkel - клеевые составы</p>
+                            <p>• Rehau - оконные системы</p>
+                            <p>• Kerama Marazzi - керамическая плитка</p>
+                            <p>• Grohe - сантехника</p>
+                            <p>• Технониколь - утеплитель</p>
+                            <p>• Ceresit - сантехника</p>
+                            <p>• Tikkurila - краска</p>
+                            <p>• Rockwool - утеплитель</p>
+                            <p>• Волма - сухие смеси</p>
+                            
+                        </div>
+                    </div>
+                    
+                    <div id="service3-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Наши преимущества</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Прямые поставки от производителей</p>
+                            <p>• Гибкая система скидок для постоянных клиентов</p>
+                            <p>• Доставка на объект в удобное время</p>
+                            <p>• Консультации по подбору материалов</p>
+                            <p>• Гарантия на все поставляемые материалы</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Услуга 4 -->
+    <div id="service-detail-4" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Изготовление декоративных изделий</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/decor.jpg" 
+                     alt="Изготовление декоративных изделий" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Мы предлагаем широкий ассортимент высококачественных декоративных материалов для создания уникальных интерьеров и экстерьеров.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('service4-section1', this)">Категории</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service4-section2', this)">Применение</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service4-section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="service4-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Категории изделий</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Декоративные штукатурки и покрытия</p>
+                            <p>• Архитектурный декор и лепнина</p>
+                            <p>• Декоративные панели и 3D-стены</p>
+                            <p>• Специальные краски и покрытия</p>
+                            <p>• Текстильные и акустические решения</p>
+                            <p>• Изделия из бетона</p>
+                            <p>• Изделия из дерева и металла</p>
+                            <p>• Изделия из природных и искусственных камней</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service4-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Области применения</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Создание акцентных стен в интерьере</p>
+                            <p>• Декорирование фасадов зданий</p>
+                            <p>• Дизайн общественных пространств</p>
+                            <p>• Реставрация исторических объектов</p>
+                            <p>• Создание уникальных текстур и эффектов</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service4-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Наши преимущества</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Эксклюзивные материалы от европейских производителей</p>
+                            <p>• Профессиональные консультации по подбору и применению</p>
+                            <p>• Собственная мастерская</p>
+                            <p>• Техническая поддержка на всех этапах работы</p>
+                            <p>• Образцы материалов для тестирования</p>
+                            <p>• Гарантия качества и долговечности</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Услуга 5 -->
+    <div id="service-detail-5" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Спецтехника и грузоперевозки</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/tehnika.jpg" 
+                     alt="Спецтехника и грузоперевозки" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Мы предлагаем услуги спецтехники для выполнения различных видов земляных работ, осуществляем доставка товаров и грузов различного назначения на объекты.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('service5-section1', this)">Виды спецтехники</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service5-section2', this)">Применение</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service5-section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="service5-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Виды спецтехники </h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Экскаваторы-погрузчики</p>
+                            <p>• Трактор</p>
+                            <p>• Техника для ГНБ</p>
+                            <p>• Транспорт для крупногабаритных перевозок</p>
+                            <p>• Транспорт для малогабаритных перевозок</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service5-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Области применения</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Строительство </p>
+                            <p>• Земляные работы </p>
+                            <p>• Погрузочно-разгрузочные работы</p>
+                            <p>• Разведка и бурение</p>
+                            <p>• Спил деревьев и кустарников</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service5-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Наши преимущества</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Оперативность выполнения задач</p>
+                            <p>• Широкий парк автоспецтехники</p>
+                            <p>• Доступные цены за услуги</p>
+                            <p>• Бесплатный выезд специалиста для оценки на обьект</p>
+                            <p>• Комплексные работы</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Услуга 6 -->
+    <div id="service-detail-6" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Земля и недвижимость</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/zemlya.jpg" 
+                     alt="Земля и недвижимость" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Мы оказываем консультативную и юридическую помощь, сопровождение в сделках по движимому и недвижимому имуществу, земельным участкам.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('service6-section1', this)">Категории</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service6-section2', this)">Применение</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('service6-section3', this)">Преимущества</button>
+                    </div>
+                    
+                    <div id="service6-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Категории услуг</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Анализ рынка и выбор оптимального формата недвижимости</p>
+                            <p>• Проработка концепции</p>
+                            <p>• Разработка финансовой модели</p>
+                            <p>• Получение разрешительной документации</p>
+                            <p>• Контроль за строительными работами</p>
+                            <p>• Продвижение и коммерциализация проекта</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service6-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Области применения</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Торговые площадки</p>
+                            <p>• Торги по банкротству</p>
+                            <p>• Рынок коммерческой недвижимости</p>
+                            <p>• Рынок частной недвижимости</p>
+                            <p>• Рынок движимого имущества</p>
+                        </div>
+                    </div>
+                    
+                    <div id="service6-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Наши преимущества</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Работаем с регионами</p>
+                            <p>• Полный анализ рынка</p>
+                            <p>• Подробный расчет инвестиционной привлекательности объекта</p>
+                            <p>• Работаем с физическими и юридическими лицами</p>
+                            <p>• Гарантия высокой доходности</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Модальные окна для проектов -->
+    <!-- Проект 1 -->
+    <div id="project-detail-1" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Элегантная современность</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/flat/title.jpg" 
+                     alt="Элегантная современность" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Дизайн проект трехкомнатной квартиры в г. Нижнем Новгороде, 2023 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project1-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project1-section2', this)">Особенности</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project1-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project1-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Дизайн-проект квартиры площадью 85 м² в стиле современной классики. Особое внимание уделено гармоничному сочетанию функциональности и эстетики.</p>
+                            <p>Пространство организовано с учетом естественного освещения и потребностей жильцов.</p>
+                            <img src="images/flat/1.jpg" 
+                                 alt="План комплекса">
+                        </div>
+                    </div>
+                    
+                    <div id="project1-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Тщательно продуманная система хранения с использованием скрытых шкафов</p>
+                            <p>• Авторские решения по зонированию пространства</p>
+                            <p>• Качественные отделочные материалы премиум-класса</p>
+                            <p>• Интегрированная подсветка и декоративные элементы</p>
+                            <p>• Эргономичная планировка для комфортного проживания</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project1-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/flat/2.jpg" 
+                                     alt="Кухня" onclick="openLightbox('images/flat/2.jpg', 'Кухня')">
+                                <img src="images/flat/3.jpg" 
+                                     alt="Спальня" onclick="openLightbox('images/flat/3.jpg', 'Спальня')">
+                                <img src="images/flat/4.jpg" 
+                                     alt="Кухня" onclick="openLightbox('images/flat/4.jpg', 'Кухня')">
+                                <img src="images/flat/5.jpg" 
+                                     alt="Прихожая" onclick="openLightbox('images/flat/5.jpg', 'Прихожая')">
+                                <img src="images/flat/6.jpg" 
+                                     alt="Спальня" onclick="openLightbox('images/flat/6.jpg', 'Спальня')">
+                                <img src="images/flat/7.jpg" 
+                                     alt="Ванная" onclick="openLightbox('images/flat/7.jpg', 'Ванная')">
+                                <img src="images/flat/8.jpg" 
+                                     alt="Туалет" onclick="openLightbox('images/flat/8.jpg', 'Туалет')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Проект 2 -->
+    <div id="project-detail-2" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Духовный оазис</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/church/1.jpg" 
+                     alt="Церковь" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Форэскизное предложение благоустройства территории, принадлежащей Преображенской церкви в г. Нижнем Новгороде, 2023 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project2-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project2-section2', this)">Экологические решения</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project2-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project2-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Комплексное благоустройство территории площадью 1200 м² вокруг храма.</p>
+                            <p>Гармоничное благоустройство церковной территории с созданием зон для духовного отдыха и созерцания.</p>
+                            <p>Проект направлен на создание атмосферы умиротворения и духовного единения.</p>
+                            <img src="images/church/2.jpg" 
+                                 alt="План дома">
+                        </div>
+                    </div>
+                    
+                    <div id="project2-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности реализации</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Организация удобных пешеходных дорожек с качественным покрытием</p>
+                            <p>• Тематические ландшафтные композиции с использованием многолетних растений</p>
+                            <p>• Зоны для тихого отдыха с деревянными скамьями</p>
+                            <p>• Декоративное оформление входной группы</p>
+                            <p>• Система вечерней подсветки территории</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project2-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/church/3.jpg" 
+                                     alt="" onclick="openLightbox('images/church/3.jpg', '')">
+                                <img src="images/church/4.jpg" 
+                                     alt="" onclick="openLightbox('images/church/4.jpg', '')">
+                                <img src="images/church/5.jpg" 
+                                     alt="" onclick="openLightbox('images/church/5.jpg', '')">
+                                <img src="images/church/6.jpg" 
+                                     alt="" onclick="openLightbox('images/church/6.jpg', '')">
+                                <img src="images/church/7.jpg" 
+                                     alt="" onclick="openLightbox('images/church/7.jpg', '')">
+                                <img src="images/church/8.jpg" 
+                                     alt="" onclick="openLightbox('images/church/8.jpg', '')">
+                                <img src="images/church/9.jpg" 
+                                     alt="" onclick="openLightbox('images/church/9.jpg', '')">
+                                <img src="images/church/10.jpg" 
+                                     alt="" onclick="openLightbox('images/church/10.jpg', '')">
+                                <img src="images/church/11.jpg" 
+                                     alt="" onclick="openLightbox('images/church/11.jpg', '')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Проект 3 -->
+    <div id="project-detail-3" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Классическая гармония </h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/facade/title.jpg" 
+                     alt="Офисный центр" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p> Дизайн-проект оформления фасадов индивидуального жилого дома в г. Саров, 2020 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project3-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project3-section2', this)">Инфраструктура</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project3-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project3-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Разработка концепции фасада загородного коттеджа площадью 220 м².</p>
+                            <p>Использованы натуральные материалы, подчеркивающие статусность и эстетику здания.</p>
+                            <p>Основной акцент сделан на гармоничном сочетании традиционных и современных элементов.</p>
+                            <img src="images/facade/1.jpg" 
+                                 alt="План офисного центра">
+                        </div>
+                    </div>
+                    
+                    <div id="project3-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Комбинированная отделка камнем и деревом</p>
+                            <p>• Строгая симметрия и сбалансированные пропорции</p>
+                            <p>• Элегантные декоративные элементы</p>
+                            <p>• Единая стилистика всех наружных конструкций</p>
+                            <p>• Функциональные решения для защиты от непогоды</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project3-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/facade/1.jpg" 
+                                     alt="" onclick="openLightbox('images/facade/1.jpg', '')">
+                                <img src="images/facade/2.jpg" 
+                                     alt="" onclick="openLightbox('images/facade/2.jpg', '')">
+                                <img src="images/facade/3.jpg" 
+                                     alt="" onclick="openLightbox('images/facade/3.jpg', '')">
+                                <img src="images/facade/title.jpg" 
+                                     alt="" onclick="openLightbox('images/facade/title.jpg', '')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Проект 4 -->
+    <div id="project-detail-4" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Интерьер квартиры в современном стиле</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/flat2/32.jpg" 
+                     alt="Квартира" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Дизайн проект интерьеров помещений в современном стиле в коттедже в г. Саров, 2019 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project4-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project4-section2', this)">Особенности дизайна</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project4-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project4-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Интерьер квартиры в современным стиле.</p>
+                            <p>Проект отличается смелыми дизайнерскими решениями, создающими уникальную атмосферу.</p>
+                            <p>Промышленная эстетика сочетается с комфортом и уютом через авторские дизайнерские решения.</p>
+                            <img src="images/flat2/31.jpg" 
+                                 alt="">
+                        </div>
+                    </div>
+                    
+                    <div id="project4-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности дизайна</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Декоративная отделка стен с использованием современных материалов</p>
+                            <p>• Многоуровневое освещение</p>
+                            <p>• Эргономичная мебель ручной работы</p>
+                            <p>• Смелые дизайнерские решения с использованием индустриальных мотивов</p>
+                            <p>• Тщательно продуманные цветовые акценты</p>
+                            <p>• Стиль - неоклассика с элементами ар-деко.</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project4-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/flat2/31.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/31.jpg', '')">
+                                <img src="images/flat2/32.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/32.jpg', '')">     
+                                <img src="images/flat2/33.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/33.jpg', '')">
+                                <img src="images/flat2/34.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/34.jpg', '')">
+                                <img src="images/flat2/35.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/35.jpg', '')">
+                                <img src="images/flat2/30.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/30.jpg', '')">
+                                <img src="images/flat2/36.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/36.jpg', '')">
+                                <img src="images/flat2/37.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/37.jpg', '')">   
+                                <img src="images/flat2/38.jpg" 
+                                     alt="" onclick="openLightbox('images/flat2/38.jpg', '')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Проект 5 -->
+    <div id="project-detail-5" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Дизайн фасада коттеджа</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/house/title.jpg" 
+                     alt="Коттедж" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Проект оформления фасадов индивидуального жилого дома в Нижегородской области, 2021 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project5-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project5-section2', this)">Особенности</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project5-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project5-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Проект фасада коттеджа площадью 180 м² в стиле минимализм.</p>
+                            <p>Основной акцент сделан на чистоте линий и лаконичности форм.</p>
+                            <p>Смелый проект современного фасада с акцентом на геометрию и контрасты. </p>
+                            <p>Динамичные линии и нестандартные формы создают запоминающийся архитектурный образ.</p>
+                            <img src="images/house/1.jpg" 
+                                 alt="">
+                        </div>
+                    </div>
+                    
+                    <div id="project5-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности дизайна</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Асимметричные объемы</p>
+                            <p>• Использование долговечных и экологичных материалов</p>
+                            <p>• Четкие геометрические формы и сдержанная цветовая гамма</p>
+                            <p>• Функциональные решения для инсоляции помещений</p>
+                            <p>• Единый стиль всех наружных элементов</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project5-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/house/1.jpg" 
+                                     alt="" onclick="openLightbox('images/house/1.jpg', '')">
+                                <img src="images/house/2.jpg" 
+                                     alt="" onclick="openLightbox('images/house/2.jpg', '')">
+                                <img src="images/house/3.jpg" 
+                                     alt="" onclick="openLightbox('images/house/3.jpg', '')">
+                                <img src="images/house/3.jpg" 
+                                     alt="" onclick="openLightbox('images/house/title.jpg', '')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Проект 6 -->
+    <div id="project-detail-6" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Функциональная эстетика</h2>
+            </div>
+            <div class="modal-body">
+                <img src="images/entrance_group/title.jpg" 
+                     alt="Ресторан" style="width:100%; max-height:400px; object-fit:cover; border-radius:5px;">
+                
+                <div class="modal-text-content">
+                    <p>Дизайн-проект входной группы в г. Нижнем Новгороде в районе площади Лядова, 2024 г.</p>
+                    
+                    <div class="modal-nav">
+                        <button class="modal-nav-btn active" onclick="showSubSection('project6-section1', this)">Описание</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project6-section2', this)">Особенности</button>
+                        <button class="modal-nav-btn" onclick="showSubSection('project6-section3', this)">Галерея</button>
+                    </div>
+                    
+                    <div id="project6-section1" class="sub-section active">
+                        <div class="sub-section-header">
+                            <h4>Подробное описание</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>Проектирование и реализация входной группы для цокольного этажа с акцентом на безопасность, удобство и современный дизайн.</p>
+                            <p>Удобный спуск и подъем, освещение и защита от осадков.</p>
+                            <p>Удачное сочетание безопасности, удобства и современного дизайна.</p>
+                            <p>Использованы прочные материалы, устойчивые к внешним воздействиям.</p>
+                            <img src="images/entrance_group/1.jpg" 
+                                 alt="План ресторана">
+                        </div>
+                    </div>
+                    
+                    <div id="project6-section2" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Особенности дизайна</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <p>• Эргономичное решение с учетом особенностей рельефа</p>
+                            <p>• Интегрированная система освещения для безопасности в темное время</p>
+                            <p>• Декоративные элементы, гармонирующие с общим стилем здания</p>
+                            <p>• Эффективная система защиты от осадков</p>
+                            <p>• Функциональная планировка и удобный доступ</p>
+                            <p>• Встроенная система дренажа</p>
+                        </div>
+                    </div>
+                    
+                    <div id="project6-section3" class="sub-section" style="display:none">
+                        <div class="sub-section-header">
+                            <h4>Галерея проекта</h4>
+                        </div>
+                        <div class="sub-section-content">
+                            <div class="modal-gallery">
+                                <img src="images/entrance_group/1.jpg" 
+                                     alt="" onclick="openLightbox('images/entrance_group/1.jpg', '')">
+                                <img src="images/entrance_group/2.jpg" 
+                                     alt="" onclick="openLightbox('images/entrance_group/2.jpg', '')">
+                                <img src="images/entrance_group/3.jpg" 
+                                     alt="" onclick="openLightbox('images/entrance_group/3.jpg', '')">
+                                <img src="images/entrance_group/title.jpg" 
+                                     alt="" onclick="openLightbox('images/entrance_group/title.jpg', '')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- Содержимое модального окна -->
+    </div>
+
+    <!-- Лайтбокс для галереи -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <span class="lightbox-prev" onclick="changeImage(-1)">&#10094;</span>
+        <span class="lightbox-next" onclick="changeImage(1)">&#10095;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Модальное окно карты -->
+    <div id="mapModal">
+        <span class="map-close" onclick="closeMapModal()">&times;</span>
+        <!-- Карта для Нижнего Новгорода -->
+        <img src="images/way-nnov.png" alt="Схема проезда Нижний Новгород" 
+             class="modal-content-img map-image" data-map="nnov" style="display: none;">
+        <!-- Карта для Москвы -->
+        <img src="images/way-moscow.png" alt="Схема проезда Москва" 
+             class="modal-content-img map-image" data-map="moscow" style="display: none;">
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
